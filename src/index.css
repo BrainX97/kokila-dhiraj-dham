@@ -9,3 +9,221 @@
 body {
   margin: 0;
 }
+
+/* =========================================
+   PREMIUM ANIMATED SERVICES BACKGROUND
+========================================= */
+
+.premium-grid {
+  background-image:
+    linear-gradient(
+      rgba(28, 30, 31, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(28, 30, 31, 0.045) 1px,
+      transparent 1px
+    );
+
+  background-size: 70px 70px;
+
+  animation: moveGrid 25s linear infinite;
+}
+
+@keyframes moveGrid {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: 70px 70px;
+  }
+}
+
+
+/* =========================================
+   FLOATING BLUEPRINT GLOW
+========================================= */
+
+@keyframes floatGlow {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(100px, 50px) scale(1.2);
+  }
+}
+
+.animate-floatGlow {
+  animation: floatGlow 14s ease-in-out infinite;
+}
+
+
+/* =========================================
+   FLOATING BRASS GLOW
+========================================= */
+
+@keyframes floatGlowSlow {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(-80px, -60px) scale(1.25);
+  }
+}
+
+.animate-floatGlowSlow {
+  animation: floatGlowSlow 18s ease-in-out infinite;
+}
+
+
+/* =========================================
+   MOVING LIGHT LINES
+========================================= */
+
+@keyframes lineMove {
+  0% {
+    transform: translateY(-25%);
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(25%);
+    opacity: 0.2;
+  }
+}
+
+.animate-lineMove {
+  animation: lineMove 10s ease-in-out infinite;
+}
+
+
+.animate-lineMoveSlow {
+  animation: lineMove 16s ease-in-out infinite reverse;
+}
+
+
+/* =========================================
+   ROTATING ARCHITECTURAL SQUARE
+========================================= */
+
+@keyframes rotateSlow {
+  from {
+    transform: rotate(45deg);
+  }
+
+  to {
+    transform: rotate(405deg);
+  }
+}
+
+.animate-rotateSlow {
+  animation: rotateSlow 30s linear infinite;
+}
+
+
+/* =========================================
+   FLOATING ARCHITECTURAL SHAPE
+========================================= */
+
+@keyframes floatShape {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-35px) rotate(8deg);
+  }
+}
+
+.animate-floatShape {
+  animation: floatShape 10s ease-in-out infinite;
+}
+
+
+/* =========================================
+   DARK PROCESS BACKGROUND GRID
+========================================= */
+
+.dark-grid {
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px
+    );
+
+  background-size: 80px 80px;
+
+  animation: moveDarkGrid 30s linear infinite;
+}
+
+@keyframes moveDarkGrid {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: 80px 80px;
+  }
+}
+
+
+/* =========================================
+   DARK SECTION FLOATING GLOW
+========================================= */
+
+@keyframes darkGlow {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(120px, -70px) scale(1.2);
+  }
+}
+
+.animate-darkGlow {
+  animation: darkGlow 16s ease-in-out infinite;
+}
+
+
+.animate-darkGlowReverse {
+  animation: darkGlow 22s ease-in-out infinite reverse;
+}
+
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-grid,
+  .dark-grid,
+  .animate-floatGlow,
+  .animate-floatGlowSlow,
+  .animate-lineMove,
+  .animate-lineMoveSlow,
+  .animate-rotateSlow,
+  .animate-floatShape,
+  .animate-darkGlow,
+  .animate-darkGlowReverse {
+    animation: none !important;
+  }
+}
+
